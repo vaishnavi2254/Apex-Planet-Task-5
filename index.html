@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fooday Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top">FOODAY<span> Restaurant</span></a>
+      <nav class="nav" id="nav">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reservation">Reservation</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero" role="banner" aria-label="Hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <h1>Tasty • Delicious • Savory</h1>
+      <p>Experience handcrafted dishes made fresh by our master chefs.</p>
+      <a href="#reservation" class="btn btn-primary">Book a Table</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container about__grid">
+      <div class="about__text">
+        <h2>Who We Are</h2>
+        <p>
+          Fooday is a modern dining destination offering a seasonal menu of
+          comfort classics and global favorites. We focus on quality ingredients,
+          warm hospitality, and memorable experiences.
+        </p>
+        <ul class="about__highlights">
+          <li>Fresh, locally sourced produce</li>
+          <li>Open kitchen &amp; cozy ambience</li>
+          <li>Vegetarian &amp; vegan options</li>
+        </ul>
+      </div>
+      <div class="about__image">
+        <img src="./Images/head chef.jpg" alt="Head chef portrait">
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section id="reservation" class="reservation section">
+    <div class="container reservation__grid">
+      <div class="reservation__form card">
+        <h2>Make a Reservation</h2>
+        <form id="reserveForm">
+          <div class="grid-2">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+          </div>
+          <div class="grid-2">
+            <input type="date" name="date" required>
+            <input type="time" name="time" required>
+          </div>
+          <div class="grid-2">
+            <input type="number" name="guests" placeholder="Guests" min="1" max="20" required>
+            <select name="occasion" aria-label="Occasion">
+              <option value="">Occasion (optional)</option>
+              <option>Birthday</option>
+              <option>Anniversary</option>
+              <option>Business</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Book Now</button>
+          <p id="reserveMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="reservation__image">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1200&auto=format&fit=crop"
+          alt="Restaurant interior">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="menu section">
+    <div class="container">
+      <h2>Our Tasty Dishes</h2>
+      <div class="menu__grid">
+        <article class="menu__card card">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop"
+            alt="Gourmet Burger">
+          <div class="menu__content">
+            <h3>Gourmet Burger</h3>
+            <p>Smoked cheddar, house pickles, brioche bun.</p>
+            <div class="price">Rs.399/-</div>
+          </div>
+        </article>
+        <article class="menu__card card">
+          <img src="./Images/Truffle Pasta.jpg" alt="Pasta">
+          <div class="menu__content">
+            <h3>Truffle Pasta</h3>
+            <p>Fresh tagliatelle, wild mushrooms, cream.</p>
+            <div class="price">Rs.450/-</div>
+          </div>
+        </article>
+        <article class="menu__card card">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1200&auto=format&fit=crop"
+            alt="Pizza">
+          <div class="menu__content">
+            <h3>Wood-fired Pizza</h3>
+            <p>San Marzano tomato, mozzarella, basil.</p>
+            <div class="price">Rs.550/-</div>
+          </div>
+        </article>
+        <article class="menu__card card">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1200&auto=format&fit=crop"
+            alt="Salad">
+          <div class="menu__content">
+            <h3>Garden Salad</h3>
+            <p>Heirloom greens, citrus vinaigrette, seeds.</p>
+            <div class="price">Rs.399/-</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEF -->
+  <section class="chef section section--dark">
+    <div class="container chef__inner">
+      <div class="chef__text">
+        <h2>Meet Our Chef</h2>
+        <p>Chef Marco brings 15+ years of Michelin-star experience and a passion for seasonal cooking.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+
+      </div>
+      <img class="chef__image" src="./Images/chef in kitchen.jpg" alt="Chef in kitchen">
+    </div>
+  </section>
+
+  <!-- BLOG / SPECIALS CAROUSEL -->
+  <section id="blog" class="blog section">
+    <div class="container">
+      <h2>Our Featured Blog</h2>
+
+      <div class="carousel" id="carousel">
+        <button class="carousel__control prev" aria-label="Previous slide">&#10094;</button>
+        <div class="carousel__track">
+          <article class="slide card">
+            <img src="./Images/delicious-food-table.jpg" alt="Food">
+            <div class="slide__content">
+              <h3>Authentic Food</h3>
+              <p>Flavors of India, Served with Love</p>
+            </div>
+          </article>
+          <article class="slide card">
+            <img src="./Images/Desserts.jpg" alt="Desserts">
+            <div class="slide__content">
+              <h3>Seasonal Desserts</h3>
+              <p>Fruit-forward sweets that end your meal on a high note.</p>
+            </div>
+          </article>
+          <article class="slide card">
+            <img src="./Images/beverages.jpg" alt="Beverages">
+            <div class="slide__content">
+              <h3>Beverages</h3>
+              <p>Sustainably sourced and grilled to perfection.</p>
+            </div>
+          </article>
+        </div>
+        <button class="carousel__control next" aria-label="Next slide">&#10095;</button>
+        <div class="carousel__dots" id="carouselDots" aria-label="Carousel Pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <h2>What Our Customers Say</h2>
+      <blockquote>“The food was absolutely wonderful, from preparation to presentation!”</blockquote>
+      <cite>— Happy Customer</cite>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3>Fooday Restaurant</h3>
+        <p>The Flavors Street, Pune 411 037</p>
+        <p>Open : 9:00 AM – 11:00 PM</p>
+
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+91 98765 43210</p>
+        <p>hello@fooday.gmail.com</p>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form id="newsletterForm" class="newsletter">
+          <input type="email" placeholder="Your email" required>
+          <br><br>
+          <button class="btn btn-secondary" type="submit">Subscribe</button>
+          <p id="newsMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Fooday Restaurant • All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

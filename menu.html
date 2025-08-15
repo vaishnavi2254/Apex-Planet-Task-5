@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Fooday Restaurant</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header" id="top">
+        <div class="container header-inner">
+            <a class="logo" href="#top">FOODAY<span> Restaurant</span></a>
+            <nav class="nav" id="nav">
+                <ul class="nav-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reservation">Reservation</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="menu-section container">
+        <h2>Our Delicious Menu</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="starters">Starters</button>
+            <button class="filter-btn" data-category="main">Main Course</button>
+            <button class="filter-btn" data-category="desserts">Desserts</button>
+            <button class="filter-btn" data-category="beverages">Beverages</button>
+        </div>
+        <div class="menu-grid">
+            <!-- Starters -->
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Hara Bhara Kebab.jpg" alt="Hara Bhara Kebab">
+                <h3>Hara Bhara Kebab</h3>
+                <p>Green, Fresh & Full of Flavour!</p>
+                <span>Rs.349/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Paneer Tikka.jpeg" alt="Paneer Tikka">
+                <h3>Paneer Tikka</h3>
+                <p> Smoky, Spicy, Simply Irresistible!</p>
+                <span>Rs.399/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Stuffed Mushrooms.jpeg" alt="Stuffed Mushrooms">
+                <h3>Stuffed Mushrooms</h3>
+                <p>Little Bites, Big Flavors!</p>
+                <span>Rs.299/-<span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Vegetable Spring Rolls.jpeg" alt="Vegetable Spring Rolls">
+                <h3>Vegetable Spring Rolls</h3>
+                <p> Crispy Wraps of Freshness!</p>
+                <span>Rs.249/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Cheese Corn Balls.jpeg" alt="Cheese Corn Balls">
+                <h3>Cheese Corn Balls</h3>
+                <p>Golden Bites of Gooey Delight!</p>
+                <span>Rs.299/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Beetroot Kebab.jpeg" alt="Beetroot Kebab">
+                <h3>Beetroot Kebab</h3>
+                <p>A Colorful Twist of Health & Taste!</p>
+                <span>Rs.199/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Roasted Masala Papad.jpeg" alt="Roasted Masala Papad">
+                <h3>Roasted Masala Papad</h3>
+                <p>Crunchy, Spicy, Irresistible!</p>
+                <span>Rs.149/-</span>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="./Images/Stuffed Papad Roll.jpeg" alt="Stuffed Papad Roll">
+                <h3>Stuffed Papad Roll</h3>
+                <p>Crispy Outside, Flavor Explosion Inside!</p>
+                <span>Rs.189/-</span>
+            </div>
+
+            <!-- Main Course -->
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Vegetable Lasagna.jpg" alt="Vegetable Lasagna">
+                <h3>Vegetable Lasagna</h3>
+                <p>Layers of Love and Garden Fresh Goodness!</p>
+                <span>Rs.399/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Rajma Masala.jpeg" alt="Rajma Masala">
+                <h3>Rajma Masala </h3>
+                <p>Hearty Red Kidney Beans in a Rich, Spiced Gravy!</p>
+                <span>Rs.289/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Kashmiri Pulao.jpeg" alt="Kashmiri Pulao">
+                <h3>Kashmiri Pulao </h3>
+                <p>Fragrant Basmati Rice with Nuts, Fruits & Saffron Magic!</p>
+                <span>Rs.349/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Jeera Rice.jpg" alt="Jeera Rice">
+                <h3>Jeera Rice </h3>
+                <p>Aromatic Basmati Rice Infused with Roasted Cumin Seeds!</p> 
+                <span>Rs.199/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Chole - Chana Masala.jpeg" alt="Chole - Chana Masala">
+                <h3>Chole - Chana Masala </h3>
+                <p>Hearty Chickpeas in a Spiced, Tangy Tomato Gravy!</p>
+                <span>Rs.299/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Paneer Lababdar.jpeg" alt="Paneer Lababdar">
+                <h3>Paneer Lababdar</h3>
+                <p>Creamy, Rich Cottage Cheese Curry with Aromatic Spices!</p>
+                <span>Rs.399/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Dum Aloo Kashmiri.jpeg" alt="Dum Aloo Kashmiri">
+                <h3> Dum Aloo Kashmiri</h3>
+                <p>Baby Potatoes in a Rich, Spiced Yogurt Gravy!</p>
+                <span>Rs.200/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Hyderabadi Dum Biryani.jpeg" alt="Hyderabadi Dum Biryani">
+                <h3> Hyderabadi Dum Biryani</h3>
+                <p>Fragrant Layers of Rice & Spiced Meat, Slow-Cooked to Perfection!</p>
+                <span>Rs.599/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Lucknowi Biryani.jpeg" alt="Lucknowi Biryani">
+                <h3> Lucknowi Biryani</h3>
+                <p>A Royal Awadhi Delight with Subtle Spices & Aroma</p>
+                <span>rS.650/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Dal Makhani.jpeg" alt="Dal Makhani">
+                <h3>Dal Makhani</h3>
+                <p>Slow-Cooked Black Lentils in a Creamy, Buttery Gravy</p>
+                <span>Rs.389/-</span>
+            </div>
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Paneer Tikka Masala.jpeg" alt="Paneer Tikka Masala">
+                <h3>Paneer Tikka Masala</h3>
+                <p>Grilled Cottage Cheese in a Rich, Spiced Tomato Cream Sauce</p>
+                <span>Rs.580/-</span>
+            </div>
+
+            <div class="menu-item" data-category="main">
+                <img src="./Images/Masala Khichdi.jpeg" alt="Masala Khichdi">
+                <h3>Masala Khichdi</h3>
+                <p>Comforting Mix of Rice, Lentils & Spices</p>
+                <span>Rs.350/-</span>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/New York Cheesecake.jpg" alt="New York Cheesecake">
+                <h3>New York Cheesecake</h3>
+                <p>Rich, Creamy & Indulgent Dessert</p>
+                <span>Rs.349/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Kulfi.jpeg" alt="Kulfi">
+                <h3>Kulfi</h3>
+                <p> Traditional Indian Frozen Dessert</p>
+                <span>Rs.149/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Vanilla Ice Cream.jpeg" alt="Ice Cream">
+                <h3>Vanilla Ice Cream</h3>
+                <p>Creamy vanilla ice cream with toppings</p>
+                <span>Rs.159/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Belgian Chocolate Mousse.jpeg" alt="Belgian Chocolate Mousse">
+                <h3>Belgian Chocolate Mousse</h3>
+                <p>Silky, decadent, and irresistibly Belgian</p>
+                <span>Rs.349/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Shrikhand.jpeg" alt="Shrikhand ">
+                <h3>Shrikhand </h3>
+                <p>Creamy sweetness with a touch of tradition.</p>
+                <span>Rs.249/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Kesar Phirni.jpeg" alt="Kesar Phirni">
+                <h3>Kesar Phirni</h3>
+                <p>Golden saffron bliss in every spoonful</p>
+                <span>Rs.249/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Gulab Jamun with Rabri.jpg" alt="Gulab Jamun with Rabri">
+                <h3>Gulab Jamun with Rabri</h3>
+                <p>Soft, syrupy love crowned with creamy indulgence</p>
+                <span>Rs.199/-</span>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="./Images/Rasmalai.jpeg" alt="Rasmalai">
+                <h3>Rasmalai</h3>
+                <p>Soft, saffron-kissed bliss in every bite</p>
+                <span>Rs.249/-</span>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Virgin Mojito.jpg" alt="Virgin Mojito">
+                <h3>Virgin Mojito</h3>
+                <p>Pure refreshment, no spirits</p>
+                <span>Rs.289/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Cold Brew Coffee.jpg" alt="Cold Brew Coffee">
+                <h3>Cold Brew Coffee</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span>Rs.329/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Strawberry Smoothie.jpg" alt="Strawberry Smoothie">
+                <h3>Strawberry Smoothie</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span>Rs.299/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Mint Lemon Water.jpg" alt="Mint Lemon Water">
+                <h3>Mint Lemon Water</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span>Rs.169/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Herbal Tea.jpeg" alt="Herbal Tea">
+                <h3>Herbal Tea</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span>Rs.129/-</span>
+            </div>
+
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Milshake.png" alt="Milkshake">
+                <h3>Milkshake</h3>
+                <p>Crafted for creamy perfections!</p>
+                <span>Rs.189/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Hot Chocolate.png" alt="Hot Chocolate">
+                <h3>Hot Chocolate</h3>
+                <p>Pure Comfort, Sip by Sip</p>
+                <span>Rs.199/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/sparkling water with lemon.png" alt="Sparkling Water with Lemon">
+                <h3>Sparkling Water with Lemon</h3>
+                <p>Eat, Sleep, Cocktail, Repeat.</p>
+                <span>Rs.149/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Iced Tea.png" alt="Iced Tea">
+                <h3>Iced Tea</h3>
+                <p>The Perfect Chill</p>
+                <span>Rs.179/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Cappuccino.png" alt="Coffee">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span>Rs.269/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Lemonade.jpg" alt="Fresh Lemonade">
+                <h3>Fresh Lemonade</h3>
+                <p>Freshly Squeezed, Delightfully Zesty.</p>
+                <span>Rs.159/-</span>
+            </div>
+            <div class="menu-item" data-category="beverages">
+                <img src="./Images/Coffee Latte.jpg" alt="Coffee Latte">
+                <h3>Coffee Latte</h3>
+                <p>Life's too short for weak coffee</p>
+                <span>Rs.219/-</span>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer__grid">
+            <div>
+                <h3>Fooday Restaurant</h3>
+                <p>The Flavors Street, Pune 411 037</p>
+                <p>Open : 9:00 AM – 11:00 PM</p>
+
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>+91 98765 43210</p>
+                <p>hello@fooday.gmail.com</p>
+
+            </div>
+            <div>
+                <h4>Newsletter</h4>
+                <form id="newsletterForm" class="newsletter">
+                    <input type="email" placeholder="Your email" required>
+                    <br><br>
+                    <button class="btn btn-secondary" type="submit">Subscribe</button>
+                    <p id="newsMsg" class="form-msg" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; <span id="year"></span> Fooday Restaurant • All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>
